@@ -1,2 +1,42 @@
 /* For information on how to create your own theme, please refer to:
 http://ionicframework.com/docs/theming/ */
+
+/* Paleta de la presentación PRIMIAD */
+:root {
+  --ion-font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  --p-bg: #f9f7f3;
+  --p-ink: #1e293b;
+  --p-muted: #64748b;
+  --p-teal: #0f766e;
+  --p-teal-icon: #0f766e;
+  --p-coral: #e07a5f;
+  --p-card: #ffffff;
+  --p-card-ink: #1e293b;
+  --p-border: #ece7df;
+  --p-placeholder: #eef2f6;
+
+  --ion-background-color: var(--p-bg);
+}
+
+/* Modo nocturno (según el sistema), como en la interfaz MVP */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --p-bg: #1e293b;
+    --p-ink: #f8fafc;
+    --p-muted: #94a3b8;
+    --p-teal-icon: #5eead4;
+    --p-card: #334155;
+    --p-card-ink: #f1f5f9;
+    --p-border: transparent;
+    --p-placeholder: #2a3647;
+
+    --ion-background-color: var(--p-bg);
+  }
+}
+
+/* Gana a la paleta oscura de Ionic (.ios body / .md body) */
+html.ios body,
+html.md body {
+  --ion-background-color: var(--p-bg);
+}
